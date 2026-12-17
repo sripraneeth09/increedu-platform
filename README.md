@@ -381,10 +381,6 @@ This uses `nodemon` to watch for changes and restart the server automatically.
 ### Development
 - **nodemon** - Auto-restart on file changes
 
-## 📄 License
-
-This project is part of the InCreEdu platform. All rights reserved.
-
 ## 👥 Support
 
 For issues or questions:
